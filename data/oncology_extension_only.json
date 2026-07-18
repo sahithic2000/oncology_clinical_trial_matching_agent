@@ -1,0 +1,432 @@
+[
+  {
+    "metadata": {
+      "source": "hackathon-generated-synthetic-extension",
+      "synthetic": true,
+      "patient_name": "Maria Elena Rivera",
+      "visit_title": "Metastatic EGFR-mutated NSCLC after osimertinib",
+      "expected_match_category": "HIGH"
+    },
+    "patient_context": {
+      "patient": {
+        "resourceType": "Patient",
+        "gender": "female",
+        "birthDate": "1963-04-18"
+      },
+      "longitudinal_summary": {
+        "condition_labels": [
+          "Stage IV NSCLC",
+          "EGFR exon 19 deletion",
+          "Stable treated brain metastases"
+        ],
+        "medication_labels": [
+          "Osimertinib 80 mg daily — completed"
+        ]
+      }
+    },
+    "encounter_fhir": {
+      "related_resources": {
+        "Condition": [
+          {
+            "resourceType": "Condition",
+            "code": {
+              "text": "Stage IV lung adenocarcinoma"
+            }
+          },
+          {
+            "resourceType": "Condition",
+            "code": {
+              "text": "Stable treated brain metastases"
+            }
+          }
+        ],
+        "Observation": [
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "ECOG performance status"
+            },
+            "valueInteger": 1
+          },
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "Creatinine"
+            },
+            "valueQuantity": {
+              "value": 1.1,
+              "unit": "mg/dL"
+            }
+          },
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "Platelets"
+            },
+            "valueQuantity": {
+              "value": 182,
+              "unit": "10*3/uL"
+            }
+          },
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "Hemoglobin"
+            },
+            "valueQuantity": {
+              "value": 11.7,
+              "unit": "g/dL"
+            }
+          },
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "AST"
+            },
+            "valueQuantity": {
+              "value": 27,
+              "unit": "U/L"
+            }
+          },
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "ALT"
+            },
+            "valueQuantity": {
+              "value": 24,
+              "unit": "U/L"
+            }
+          }
+        ],
+        "MedicationRequest": [
+          {
+            "resourceType": "MedicationRequest",
+            "status": "completed",
+            "medicationCodeableConcept": {
+              "text": "Osimertinib 80 mg oral daily"
+            },
+            "note": [
+              {
+                "text": "Stopped after progression in late May 2026. Exact final dose date is not confirmed."
+              }
+            ]
+          }
+        ],
+        "Procedure": [
+          {
+            "resourceType": "Procedure",
+            "status": "completed",
+            "code": {
+              "text": "Stereotactic radiosurgery to brain metastases"
+            },
+            "performedDateTime": "2026-01-15"
+          }
+        ],
+        "DiagnosticReport": [
+          {
+            "resourceType": "DiagnosticReport",
+            "status": "final",
+            "code": {
+              "text": "Molecular pathology"
+            },
+            "conclusion": "Lung adenocarcinoma. EGFR exon 19 deletion detected. ALK negative. ROS1 negative. PD-L1 TPS 20%."
+          },
+          {
+            "resourceType": "DiagnosticReport",
+            "status": "final",
+            "code": {
+              "text": "MRI brain"
+            },
+            "conclusion": "Previously treated brain metastases remain stable. No new enhancing intracranial lesions."
+          }
+        ]
+      }
+    },
+    "transcript": "Patient requests clinical-trial review after progression on osimertinib. ECOG performance status is 1. The treated brain metastases are stable. The exact date of the last osimertinib dose is not confirmed, and creatinine clearance has not been calculated.",
+    "note": "63-year-old woman with metastatic EGFR exon 19-mutated NSCLC after progression on osimertinib. ECOG 1. Stable treated CNS disease. Renal, hepatic, and hematologic laboratory results are generally preserved. Patient requests clinical-trial review.",
+    "after_visit_summary": "The research team will review clinical-trial options. The exact prior-treatment washout period and protocol-specific renal requirements still need confirmation."
+  },
+  {
+    "metadata": {
+      "source": "hackathon-generated-synthetic-extension",
+      "synthetic": true,
+      "patient_name": "Jennifer Soo Lee",
+      "visit_title": "Residual triple-negative breast cancer after neoadjuvant therapy",
+      "expected_match_category": "MODERATE"
+    },
+    "patient_context": {
+      "patient": {
+        "resourceType": "Patient",
+        "gender": "female",
+        "birthDate": "1977-02-03"
+      },
+      "longitudinal_summary": {
+        "condition_labels": [
+          "Stage III triple-negative breast cancer",
+          "Residual disease after neoadjuvant therapy"
+        ],
+        "medication_labels": [
+          "Pembrolizumab, carboplatin, and paclitaxel — completed"
+        ]
+      }
+    },
+    "encounter_fhir": {
+      "related_resources": {
+        "Condition": [
+          {
+            "resourceType": "Condition",
+            "code": {
+              "text": "Stage III triple-negative breast cancer"
+            }
+          },
+          {
+            "resourceType": "Condition",
+            "code": {
+              "text": "Residual invasive disease after surgery"
+            }
+          }
+        ],
+        "Observation": [
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "ECOG performance status"
+            },
+            "valueInteger": 0
+          },
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "Creatinine"
+            },
+            "valueQuantity": {
+              "value": 0.8,
+              "unit": "mg/dL"
+            }
+          },
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "Platelets"
+            },
+            "valueQuantity": {
+              "value": 156,
+              "unit": "10*3/uL"
+            }
+          },
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "Hemoglobin"
+            },
+            "valueQuantity": {
+              "value": 9.8,
+              "unit": "g/dL"
+            }
+          },
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "ALT"
+            },
+            "valueQuantity": {
+              "value": 19,
+              "unit": "U/L"
+            }
+          }
+        ],
+        "MedicationRequest": [
+          {
+            "resourceType": "MedicationRequest",
+            "status": "completed",
+            "medicationCodeableConcept": {
+              "text": "Pembrolizumab with carboplatin and paclitaxel"
+            }
+          }
+        ],
+        "Procedure": [
+          {
+            "resourceType": "Procedure",
+            "status": "completed",
+            "code": {
+              "text": "Lumpectomy with sentinel lymph-node biopsy"
+            },
+            "performedDateTime": "2026-03-22"
+          }
+        ],
+        "DiagnosticReport": [
+          {
+            "resourceType": "DiagnosticReport",
+            "status": "final",
+            "code": {
+              "text": "Breast tumor pathology"
+            },
+            "conclusion": "Residual invasive ductal carcinoma. ER negative, PR negative, HER2 0, PD-L1 CPS 15."
+          },
+          {
+            "resourceType": "DiagnosticReport",
+            "status": "preliminary",
+            "code": {
+              "text": "Germline genetic testing"
+            },
+            "conclusion": "BRCA testing ordered. Result is not available in the reviewed chart."
+          }
+        ]
+      }
+    },
+    "transcript": "Patient asks about clinical trials for residual triple-negative breast cancer. ECOG performance status is 0. Kidney and liver function are preserved, but mild anemia is present. BRCA testing is pending. No recent pregnancy-test result or updated breast MRI is present.",
+    "note": "49-year-old woman with stage III triple-negative breast cancer and residual disease after neoadjuvant pembrolizumab-based chemotherapy and surgery. ECOG 0. PD-L1 CPS 15. Hemoglobin 9.8 g/dL. BRCA testing remains pending.",
+    "after_visit_summary": "Review residual-disease clinical trials. Verify each protocol's hemoglobin threshold and obtain missing BRCA, pregnancy-testing, and imaging information."
+  },
+  {
+    "metadata": {
+      "source": "hackathon-generated-synthetic-extension",
+      "synthetic": true,
+      "patient_name": "Robert Luis Martinez",
+      "visit_title": "Metastatic colorectal cancer with hepatic dysfunction",
+      "expected_match_category": "LOW"
+    },
+    "patient_context": {
+      "patient": {
+        "resourceType": "Patient",
+        "gender": "male",
+        "birthDate": "1955-09-09"
+      },
+      "longitudinal_summary": {
+        "condition_labels": [
+          "Metastatic colorectal adenocarcinoma",
+          "KRAS G12D mutation",
+          "Progressive liver metastases"
+        ],
+        "medication_labels": [
+          "FOLFOX — completed",
+          "FOLFIRI — completed",
+          "Trifluridine/tipiracil — completed"
+        ]
+      }
+    },
+    "encounter_fhir": {
+      "related_resources": {
+        "Condition": [
+          {
+            "resourceType": "Condition",
+            "code": {
+              "text": "Metastatic colorectal adenocarcinoma"
+            }
+          },
+          {
+            "resourceType": "Condition",
+            "code": {
+              "text": "Progressive liver metastases with biliary obstruction"
+            }
+          }
+        ],
+        "Observation": [
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "ECOG performance status"
+            },
+            "valueInteger": 3
+          },
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "Platelets"
+            },
+            "valueQuantity": {
+              "value": 72,
+              "unit": "10*3/uL"
+            }
+          },
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "Hemoglobin"
+            },
+            "valueQuantity": {
+              "value": 8.4,
+              "unit": "g/dL"
+            }
+          },
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "Total bilirubin"
+            },
+            "valueQuantity": {
+              "value": 3.1,
+              "unit": "mg/dL"
+            }
+          },
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "AST"
+            },
+            "valueQuantity": {
+              "value": 142,
+              "unit": "U/L"
+            }
+          },
+          {
+            "resourceType": "Observation",
+            "code": {
+              "text": "ALT"
+            },
+            "valueQuantity": {
+              "value": 96,
+              "unit": "U/L"
+            }
+          }
+        ],
+        "MedicationRequest": [
+          {
+            "resourceType": "MedicationRequest",
+            "status": "completed",
+            "medicationCodeableConcept": {
+              "text": "FOLFOX, FOLFIRI, and trifluridine/tipiracil"
+            },
+            "note": [
+              {
+                "text": "Multiple prior lines with progression or intolerance."
+              }
+            ]
+          }
+        ],
+        "Procedure": [
+          {
+            "resourceType": "Procedure",
+            "status": "completed",
+            "code": {
+              "text": "Hospitalization for cholangitis and biliary stent placement"
+            },
+            "performedDateTime": "2026-06-21"
+          }
+        ],
+        "DiagnosticReport": [
+          {
+            "resourceType": "DiagnosticReport",
+            "status": "final",
+            "code": {
+              "text": "Molecular pathology"
+            },
+            "conclusion": "KRAS G12D mutation detected. BRAF V600E negative. Microsatellite stable. HER2 not amplified."
+          },
+          {
+            "resourceType": "DiagnosticReport",
+            "status": "final",
+            "code": {
+              "text": "CT chest, abdomen, and pelvis"
+            },
+            "conclusion": "Progressive multifocal liver metastases with biliary obstruction and ascites."
+          }
+        ]
+      }
+    },
+    "transcript": "Patient asks whether a clinical trial remains possible. ECOG performance status is 3. Platelets are 72, hemoglobin is 8.4, bilirubin is 3.1, and the patient was recently hospitalized for cholangitis.",
+    "note": "71-year-old man with metastatic colorectal cancer after multiple prior therapies. ECOG 3 with thrombocytopenia, anemia, hepatic dysfunction, progressive liver metastases, and a recent serious infection.",
+    "after_visit_summary": "Current performance status, blood counts, hepatic function, and recent infection may exclude the patient from many interventional trials. Any result should show the exact conflicting criteria."
+  }
+]
